@@ -1,4 +1,8 @@
 # Test Coverage Report
+# Code Coverage Report
+```
 github.com/tan-tran-newhorizon/golang-project-workflow/docs/docs.go:33:	init		0.0%
 github.com/tan-tran-newhorizon/golang-project-workflow/main.go:10:	main		0.0%
 total:									(statements)	0.0%
+```
+
