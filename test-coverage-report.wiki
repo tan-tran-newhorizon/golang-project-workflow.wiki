@@ -1,8 +1,11 @@
 # Test Coverage Report
 # Code Coverage Report
 ```
-github.com/tan-tran-newhorizon/golang-project-workflow/docs/docs.go:33:	init		0.0%
-github.com/tan-tran-newhorizon/golang-project-workflow/main.go:10:	main		0.0%
-total:									(statements)	0.0%
+github.com/tan-tran-newhorizon/golang-project-workflow/docs/docs.go:33:		init		0.0%
+github.com/tan-tran-newhorizon/golang-project-workflow/handlers/handlers.go:14:	CreateUser	0.0%
+github.com/tan-tran-newhorizon/golang-project-workflow/handlers/handlers.go:30:	GetUser		0.0%
+github.com/tan-tran-newhorizon/golang-project-workflow/main.go:16:		main		0.0%
+github.com/tan-tran-newhorizon/golang-project-workflow/main.go:44:		generateToken	0.0%
+total:										(statements)	0.0%
 ```
 
