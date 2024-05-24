@@ -1,5 +1,5 @@
 == 4 issues: ==
- * errcheck: 2
+* errcheck: 2
 * gosec: 1
 * staticcheck: 1
 
