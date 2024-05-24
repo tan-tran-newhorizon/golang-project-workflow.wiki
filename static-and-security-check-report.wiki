@@ -1,3 +1,4 @@
+Report Id: main-8efac15-77f8dd20-e297-48de-8120-4e6c2bbd61c9
 == 4 issues: ==
 * errcheck: 2
 * gosec: 1
